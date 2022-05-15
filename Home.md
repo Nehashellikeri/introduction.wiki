@@ -1,6 +1,6 @@
 |SINO|NAME|HOBBIES|PHOTOS|
 |----|----|-------|------|
-|1|NEHA|READING|![WhatsApp Image 2022-05-15 at 7 41 54 PM](https://user-images.githubusercontent.com/105427364/168478445-8941dc66-efda-48cd-b526-a14fa879f57d.jpeg)|
+|1|NEHA|READING|<img src="https://user-images.githubusercontent.com/105427364/168481616-57fcd95e-8018-4c39-8299-8a03b5a94ce7.jpeg" width="150" height="200">|
 |2|SAHANA|        |     |
 |3|ROHAN|PLAYING|     |
 |4|JAYANT|         |     |
